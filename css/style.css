@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: azure;
+    font-family: Arial, sans-serif;
+}
+.padre {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+    margin: 5px;
+}
+.bienvenida {
+    background-color: lemonchiffon;
+    padding: 5px;
+    margin: 5px;
+    width: 100%;
+}
+.inicio {
+    background-color: mistyrose;
+    margin: 5px;
+    padding: 5px;
+    width: 100%;
+}
+.titulo h1,
+.titulo h2 {
+    text-align: center;
+}
+h1 {
+    font-size: 50px;
+}
+h2 {
+    font-size: 50px;
+}
+.imagen {
+    display: flex;
+    justify-content: center;
+}
+.formulario {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid purple;
+    border-radius: 20px;
+}
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 100%;
+}
+button {
+    padding: 10px;
+    margin: 10px;
+    width: 110%;
+    justify-content: center;
+}

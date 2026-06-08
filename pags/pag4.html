@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/est2.css">
+    <title>Conversor</title>
+</head>
+<body>
+    <div class="pagina">
+        <header class="cabecera">
+            <h1>Conversor de Bases</h1>
+        </header>
+        <div class="area">
+            <nav class="menu">
+                <h2>Menú</h2>
+                <ul>
+                    <li><a href="pag1.html">Inicio</a></li>
+                    <li><a href="pag2.html">CSS</a></li>
+                    <li><a href="pag3.html">Formulario</a></li>
+                    <li><a href="pag4.html">Conversor</a></li>
+                    <li><a href="pag5.html">Clima</a></li>
+                </ul>
+            </nav>
+            <main class="contenido">
+                <section class="convertidor-js">
+                    <h2>Conversor de bases</h2>
+                    <label for="baseOrigen">Base origen:</label>
+                    <input type="number" id="baseOrigen" value="10" min="2" max="36">
+                    <label for="numero">Número:</label>
+                    <input type="text" id="numero">
+                    <label for="baseDestino">Base destino:</label>
+                    <input type="number" id="baseDestino" value="2" min="2" max="36">
+                    <button id="calcular">CALC</button>
+                    <p id="resultado"></p>
+                </section>
+            </main>
+        </div>
+        <footer class="pie">
+            <p>Desarrollado por jhonatan hilaquita, 2026</p>
+        </footer>
+    </div>
+    <script src="../js/pag4.js"></script>
+</body>
+</html>
